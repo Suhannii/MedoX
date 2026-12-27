@@ -2,7 +2,6 @@
 
 **Offline-resilient AI voice scribe and epidemic tracker for rural healthcare**
 
-
 ## The problem
 
 Auxiliary Nurse Midwives (ANMs) serving rural communities lose patient time to manual, repetitive paper registers. Many digital tools assume a keyboard, a stable connection and English.
