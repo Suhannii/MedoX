@@ -2,7 +2,6 @@
 
 **Offline-resilient AI voice scribe and epidemic tracker for rural healthcare**
 
-Built for the GNEC Hackathon · UN SDG 3: Good Health and Well-being (Target 3.c)
 
 ## The problem
 
